@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Inscripciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Inscripciones a Cursos</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Registrar inscripción</h2>
+
+            <form id="formulario">
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Nombre completo"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Correo electrónico"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="cedula"
+                    placeholder="Cédula (10 dígitos)"
+                    inputmode="numeric"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="curso"
+                    placeholder="Nombre del curso"
+                    required
+                >
+
+                <label for="fecha">Fecha de inscripción</label>
+                <input
+                    type="date"
+                    id="fecha"
+                    required
+                >
+
+                <label for="modalidad">Modalidad del curso</label>
+                <select id="modalidad" required>
+                    <option value="">Selecciona una modalidad</option>
+                    <option value="Presencial">Presencial</option>
+                    <option value="Virtual">Virtual</option>
+                </select>
+
+                <button type="submit">Registrar inscripción</button>
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+
+        <section>
+            <h2>Inscripciones registradas</h2>
+            <div id="lista"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

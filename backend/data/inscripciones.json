@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "nombre": "elkin salvatierra",
+    "email": "salvatierraelkin87@gmail.com",
+    "curso": "desarrollo web"
+  },
+  {
+    "id": 2,
+    "nombre": "elkin salvatierra",
+    "email": "salvatierraelkin87@gmail.com",
+    "cedula": "0999999999",
+    "curso": "desarrollo web",
+    "fecha": "2026-12-02",
+    "modalidad": "Presencial"
+  },
+  {
+    "id": 3,
+    "nombre": "pedro gonzales",
+    "email": "pedro@gmail.com",
+    "cedula": "0912345678",
+    "curso": "Programación Web",
+    "fecha": "2026-12-02",
+    "modalidad": "Presencial"
+  },
+  {
+    "id": 4,
+    "nombre": "james villarreal",
+    "email": "gomez12@gmail.com",
+    "cedula": "0999999999",
+    "curso": "desarrollo web",
+    "fecha": "2026-12-02",
+    "modalidad": "Presencial"
+  }
+]
